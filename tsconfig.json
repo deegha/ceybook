@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020" /* Set to a modern ECMAScript version */,
+    "module": "CommonJS" /* Use CommonJS modules for Node.js */,
+    "outDir": "./dist" /* Where to output compiled JavaScript */,
+    "rootDir": "./src" /* Where your TypeScript source is */,
+    "strict": true /* Enable all strict type-checking */,
+    "esModuleInterop": true /* Allows default imports from CJS modules */,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src/**/*"] // Only compile files in the 'src' folder
+}
